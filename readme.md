@@ -18,12 +18,12 @@ $ rank
 
 ### Featured Work
 
-- **[Innei/Yohaku](https://github.com/Innei/Yohaku)** — 余白 / Yohaku — A typographic design system for written content. One accent, three neutral tiers, the rest is whitespace. ★221
+- **[Innei/Yohaku](https://github.com/Innei/Yohaku)** — 余白 / Yohaku — A typographic design system for written content. One accent, three neutral tiers, the rest is whitespace. ★222
 - **[LodyAI/lody-ios](https://github.com/LodyAI/lody-ios)** — Independent iOS client for Lody — native chat, sessions, and coding-agent collaboration on iPhone ★537
 - **[Afilmory/afilmory](https://github.com/Afilmory/afilmory)** — Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer. ★2701
-- **[Innei/artideck](https://github.com/Innei/artideck)** — Artifacts for coding agents, made to decide with you. Your agent draws artboards, design docs, whiteboards, decks, and verify reports; you pick, comment, and pass right on the page. ★1215
+- **[Innei/artideck](https://github.com/Innei/artideck)** — Artifacts for coding agents, made to decide with you. Your agent draws artboards, design docs, whiteboards, decks, and verify reports; you pick, comment, and pass right on the page. ★1219
 - **[kansoku-trade/kansoku](https://github.com/kansoku-trade/kansoku)** — AI Stock Partner on Your Mac – Local Market Information, Multi-timeframe K-line, AI Intraday Comments and Follow-up Analysis ★341
-- **[lobehub/lobehub](https://github.com/lobehub/lobehub)** — 🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week. ★86605
+- **[lobehub/lobehub](https://github.com/lobehub/lobehub)** — 🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week. ★86623
 
 ### Agent Code Navigation
 
@@ -33,11 +33,11 @@ $ rank
 
 ### Recent Writing
 
+- [The Best, or the Last](https://innei.in/notes/223) — 12/12/26
 - [On Breaking the Ice, Being on the Same Wavelength, and Relationships](https://innei.in/notes/222) — 11/30/26
 - [Append-Only Context Assembly for Multi-Turn Chat: DeepSeek 96.2% KV Cache Hits and Layered Memory Architecture](https://innei.in/posts/tech/append-only-context-kv-cache-memory-design) — 11/26/26
 - [Slimming Down Agent Skills: A/B Regression Testing with Real Sessions](https://innei.in/posts/tech/agent-skill-token-efficiency-ab-regression) — 11/25/26
 - [The Aesthetic Deficit of the AI Era: When Anyone Can Build an App](https://innei.in/posts/thinking/ai-aesthetic-deficit-anyone-can-build-an-app) — 11/19/26
-- [Ask First, Draw It Out, Then Prove It: My Ryugi Workflow for Coding Agents](https://innei.in/posts/tech/ryugi-workflow) — 11/15/26
 
 <br />
 
