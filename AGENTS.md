@@ -4,7 +4,7 @@ This page curates Innei's public repositories from the perspective of **what an 
 
 It covers both personal repositories and projects maintained under other GitHub scopes.
 
-- Included: **57** repositories (**31** copy-friendly, **26** study-first)
+- Included: **58** repositories (**32** copy-friendly, **26** study-first)
 - Scopes: personal `Innei`, org `Afilmory`, org `Torrent-Vibe`, org `mx-space`, org `jwcjs`, org `reactify-component`, org `kansoku-trade`, extra `lobehub/lobehub`
 - Copy-friendly licenses: `MIT`, `Apache-2.0`, `BSD`, `Unlicense`, `WTFPL`, `CC0`, `ISC`, and similar permissive licenses
 - Usage: start with **Copy-Friendly** when you need reusable code; use **Study-First** for high-signal maintained projects with custom, missing, or copyleft licenses
@@ -21,13 +21,13 @@ It covers both personal repositories and projects maintained under other GitHub 
 
 ### By type
 
-- **App** × 24
+- **App** × 25
 - **Library** × 19
 - **Tooling** × 14
 
 ### By license label
 
-- **MIT** × 29
+- **MIT** × 30
 - **unlicensed** × 20
 - **Apache-2.0** × 2
 - **AGPL-3.0 + additional terms** × 1
@@ -68,6 +68,7 @@ These repositories declare a clear permissive SPDX license on GitHub. Prefer the
 | [jwcjs/create-jwcjs](https://github.com/jwcjs/create-jwcjs) | `Tooling` | `MIT` | `TypeScript` | Project scaffolding CLI and starter template wiring. | 🔨 A Command Line Tool to create jwc.js project |
 | [mx-space/story-film](https://github.com/mx-space/story-film) | `App` | `MIT` | `JavaScript` | Full product structure, module boundaries, and interaction flow. | A two-minute hand-drawn film of how Mix Space grew up, told from its git history. |
 | [Innei/afilmory-film](https://github.com/Innei/afilmory-film) | `App` | `MIT` | `JavaScript` | Full product structure, module boundaries, and interaction flow. | Hand-drawn canvas film of Afilmory: one frame per commit, from the first roll to the finished gallery. |
+| [Innei/agent-gates](https://github.com/Innei/agent-gates) | `App` | `MIT` | `Shell` | Full product structure, module boundaries, and interaction flow. | Shims for macOS (pkill, killall, rm) that refuse the commands an AI coding agent can use to kill every app at once or delete a folder through an empty variable |
 | [Innei/message-engine](https://github.com/Innei/message-engine) | `Library` | `MIT` | `TypeScript` | Reusable API design, UI components, and module boundaries. | Adapter-driven, cache-aware message pipeline and token telemetry for stateful AI agents |
 | [mx-space/mx-tg-bot](https://github.com/mx-space/mx-tg-bot) | `Tooling` | `MIT` | `Rust` | CLI/service interfaces, automation flows, and integration patterns. | — |
 | [mx-space/netease-blil-api](https://github.com/mx-space/netease-blil-api) | `Library` | `MIT` | `TypeScript` | Reusable API design, UI components, and module boundaries. | One of Mix Space ecosystem. |
