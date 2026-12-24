@@ -4,7 +4,7 @@ This page curates Innei's public repositories from the perspective of **what an 
 
 It covers both personal repositories and projects maintained under other GitHub scopes.
 
-- Included: **58** repositories (**32** copy-friendly, **26** study-first)
+- Included: **59** repositories (**33** copy-friendly, **26** study-first)
 - Scopes: personal `Innei`, org `Afilmory`, org `Torrent-Vibe`, org `mx-space`, org `jwcjs`, org `reactify-component`, org `kansoku-trade`, extra `lobehub/lobehub`
 - Copy-friendly licenses: `MIT`, `Apache-2.0`, `BSD`, `Unlicense`, `WTFPL`, `CC0`, `ISC`, and similar permissive licenses
 - Usage: start with **Copy-Friendly** when you need reusable code; use **Study-First** for high-signal maintained projects with custom, missing, or copyleft licenses
@@ -22,12 +22,12 @@ It covers both personal repositories and projects maintained under other GitHub 
 ### By type
 
 - **App** × 25
-- **Library** × 19
+- **Library** × 20
 - **Tooling** × 14
 
 ### By license label
 
-- **MIT** × 30
+- **MIT** × 31
 - **unlicensed** × 20
 - **Apache-2.0** × 2
 - **AGPL-3.0 + additional terms** × 1
@@ -74,6 +74,7 @@ These repositories declare a clear permissive SPDX license on GitHub. Prefer the
 | [mx-space/netease-blil-api](https://github.com/mx-space/netease-blil-api) | `Library` | `MIT` | `TypeScript` | Reusable API design, UI components, and module boundaries. | One of Mix Space ecosystem. |
 | [Innei/fuji-geotag](https://github.com/Innei/fuji-geotag) | `Tooling` | `MIT` | `Shell` | GPX geotag backfill for Fujifilm RAF/HIF/JPG while preserving MakerNotes. | Backfill GPS into Fujifilm RAF/HIF/JPG from a GPX track without losing MakerNotes |
 | [Innei/ios26-navigation-title-transition](https://github.com/Innei/ios26-navigation-title-transition) | `App` | `MIT` | `Swift` | Full product structure, module boundaries, and interaction flow. | Notes on iOS 26 UINavigationController title blur-in and scroll edge effect |
+| [Innei/lexical-swift](https://github.com/Innei/lexical-swift) | `Library` | `MIT` | `Swift` | Reusable API design, UI components, and module boundaries. | Lexical editor for iOS, shared by Lody and MeetingASR |
 | [Innei/pi-config](https://github.com/Innei/pi-config) | `Tooling` | `MIT` | `JavaScript` | CLI/service interfaces, automation flows, and integration patterns. | My pi coding agent configuration |
 
 ## Study-First Maintained Projects
