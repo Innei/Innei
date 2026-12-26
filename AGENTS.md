@@ -4,7 +4,7 @@ This page curates Innei's public repositories from the perspective of **what an 
 
 It covers both personal repositories and projects maintained under other GitHub scopes.
 
-- Included: **59** repositories (**33** copy-friendly, **26** study-first)
+- Included: **59** repositories (**34** copy-friendly, **25** study-first)
 - Scopes: personal `Innei`, org `Afilmory`, org `Torrent-Vibe`, org `mx-space`, org `jwcjs`, org `reactify-component`, org `kansoku-trade`, extra `lobehub/lobehub`
 - Copy-friendly licenses: `MIT`, `Apache-2.0`, `BSD`, `Unlicense`, `WTFPL`, `CC0`, `ISC`, and similar permissive licenses
 - Usage: start with **Copy-Friendly** when you need reusable code; use **Study-First** for high-signal maintained projects with custom, missing, or copyleft licenses
@@ -27,12 +27,11 @@ It covers both personal repositories and projects maintained under other GitHub 
 
 ### By license label
 
-- **MIT** × 31
+- **MIT** × 32
 - **unlicensed** × 20
 - **Apache-2.0** × 2
 - **AGPL-3.0 + additional terms** × 1
 - **ANL dual (MIT lib / AGPL app)** × 1
-- **custom** × 1
 - **custom / NOASSERTION** × 1
 - **Custom dual (MIT packages / AGPL apps)** × 1
 - **GPL-3.0** × 1
@@ -43,6 +42,7 @@ These repositories declare a clear permissive SPDX license on GitHub. Prefer the
 
 | Repo | Type | License | Lang | What to copy | Description |
 | --- | --- | --- | --- | --- | --- |
+| [Innei/artideck](https://github.com/Innei/artideck) | `App` | `MIT` | `Swift` | Full product structure, module boundaries, and interaction flow. | Artifacts for coding agents. You pick, they build. Your agent draws artboards, design docs, whiteboards, decks, tables and verify reports instead of describing them in Markdown; you answer right on the page. |
 | [Innei/book-ssg-template](https://github.com/Innei/book-ssg-template) | `Tooling` | `MIT` | `TypeScript` | Document SSG template structure, content pipeline, and publishing layout. | Yet another template for document SSG. |
 | [Innei/Kagura](https://github.com/Innei/Kagura) | `App` | `MIT` | `TypeScript` | Slack-native agent orchestration, thread context, streaming UX, and CLI/SDK bridging. | A divine dance of AI in Slack — Kagura runs Claude Agent SDK and OpenAI Codex CLI natively in your workspace with thread-aware context, streaming UX, and persistent memory. |
 | [mx-space/ProcessReporterMac](https://github.com/mx-space/ProcessReporterMac) | `App` | `MIT` | `Swift` | macOS activity monitoring, AppKit lifecycle, and process reporting flows. | — |
@@ -88,7 +88,6 @@ These are actively maintained or high-signal projects under personal or org scop
 | [lobehub/lobehub](https://github.com/lobehub/lobehub) | `App` | `custom / NOASSERTION` | `TypeScript` | Large multi-agent product architecture and operator console patterns. Collaborated product — study product structure, verify license before reuse. | 🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week. |
 | [Innei/Shiro](https://github.com/Innei/Shiro) | `App` | `AGPL-3.0 + additional terms` | `TypeScript` | Personal site architecture, CMS integration, theme system, and content rendering. Study only — AGPL with extra terms. | 📜 A minimalist personal website embodying the purity of paper and freshness of snow. |
 | [Afilmory/afilmory](https://github.com/Afilmory/afilmory) | `App` | `ANL dual (MIT lib / AGPL app)` | `TypeScript` | Photo gallery product structure, S3/GitHub sync, EXIF pipeline, maps, and WebGL viewer. Library packages may be MIT; app is AGPL + attribution. | Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer. |
-| [Innei/artideck](https://github.com/Innei/artideck) | `App` | `custom` | `Swift` | Full product structure, module boundaries, and interaction flow. | Artifacts for coding agents. You pick, they build. Your agent draws artboards, design docs, whiteboards, decks, tables and verify reports instead of describing them in Markdown; you answer right on the page. |
 | [mx-space/core](https://github.com/mx-space/core) | `App` | `Custom dual (MIT packages / AGPL apps)` | `TypeScript` | AI-powered CMS core, Nest-style backend modules, and blog platform boundaries. `apps/` is AGPL; non-app packages are MIT. | AI-powered CMS core for personal blogs and creator websites, with AI summaries, translation, moderation, and writing workflows. |
 | [mx-space/kami](https://github.com/mx-space/kami) | `App` | `GPL-3.0` | `TypeScript` | Colorful flat blog theme architecture and Mix Space frontend patterns. Copyleft — study structure carefully. | 🍰 Kami is mx-space's web frontend theme. Colorful, flat, cute and comfortable. |
 | [kansoku-trade/kansoku](https://github.com/kansoku-trade/kansoku) | `App` | `unlicensed` | `TypeScript` | macOS market observatory, multi-timeframe K-line charts, local market data, and AI intraday analysis. Study only until a license is published. | AI Stock Partner on Your Mac – Local Market Information, Multi-timeframe K-line, AI Intraday Comments and Follow-up Analysis |
