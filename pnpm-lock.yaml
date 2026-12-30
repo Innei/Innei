@@ -27,8 +27,8 @@ importers:
         specifier: 1.11.18
         version: 1.11.18
       html-minifier:
-        specifier: 5.5.1
-        version: 5.5.1
+        specifier: 5.6.4
+        version: 5.6.4
       lodash-es:
         specifier: 4.18.1
         version: 4.18.1
@@ -427,6 +427,11 @@ packages:
     engines: {node: '>=0.4.0'}
     hasBin: true
 
+  acorn@8.19.2:
+    resolution: {integrity: sha512-UlXz1bm+5jr58+6wbIbp2doUeFW8j+aQzLQjdP5o3jymYJ4GzQcYgqEKrMXG+4GSaQ3UB6pF6TmtxQwLmLq6gA==}
+    engines: {node: '>=0.4.0'}
+    hasBin: true
+
   agent-base@6.0.2:
     resolution: {integrity: sha512-RZNwNclF7+MS/8bDg70amg32dyeZGZxiDuQmZxKLAlQjr3jGyLx+4Kkk58UO7D2QdgFIQCovuSuZESne6RG6XQ==}
     engines: {node: '>= 6.0.0'}
@@ -617,8 +622,8 @@ packages:
     resolution: {integrity: sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A==}
     engines: {node: '>= 0.4'}
 
-  html-minifier@5.5.1:
-    resolution: {integrity: sha512-BLRgXvWt+KMx9xiIH4dXA0rgH7MQfbWArxsqTFQLLIxypvXwo9kbC9yqMf67bwFOroFjyghAHEjD+nSWIG4WIw==}
+  html-minifier@5.6.4:
+    resolution: {integrity: sha512-HhnY1O8Ln33RjLm6mZkMcTXBD2CKO5DSbaiCVnAfJyvtM6xLwCwuzyPFztWeORaGIp8fYVojhHl3vYQbPBCsgQ==}
     engines: {node: '>=22.13'}
     hasBin: true
     peerDependencies:
@@ -1099,6 +1104,8 @@ snapshots:
 
   acorn@8.19.0: {}
 
+  acorn@8.19.2: {}
+
   agent-base@6.0.2:
     dependencies:
       debug: 4.4.3
@@ -1300,9 +1307,9 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  html-minifier@5.5.1:
+  html-minifier@5.6.4:
     dependencies:
-      acorn: 8.19.0
+      acorn: 8.19.2
       commander: 15.1.0
       entities: 9.0.0
       lightningcss: 1.33.0
